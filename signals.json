@@ -1,7 +1,7 @@
 {
- "generated": 1798364635397,
- "generated_iso": "2026-12-27T09:43:55Z",
- "run_seconds": 23.2,
+ "generated": 1798364713772,
+ "generated_iso": "2026-12-27T09:45:13Z",
+ "run_seconds": 23.3,
  "scanned": [
   "XAUUSDT",
   "XAGUSDT",
@@ -64,8 +64,8 @@
   "STRNUSDT",
   "BIGTIMEUSDT",
   "ENAUSDT",
-  "SNDKUSDT",
   "SAHARAUSDT",
+  "SNDKUSDT",
   "LITUSDT",
   "OKBUSDT",
   "BCHUSDT",
@@ -89,10 +89,10 @@
   "OUSDT",
   "CLUSDT",
   "SPCXUSDT",
-  "SOXSUSDT",
-  "ICPUSDT",
-  "MMTUSDT",
   "MONUSDT",
+  "SOXSUSDT",
+  "MMTUSDT",
+  "ICPUSDT",
   "SKHYNIXUSDT",
   "RLSUSDT",
   "COREUSDT",
@@ -103,8 +103,8 @@
   "XDPUSDT",
   "CCUSDT",
   "EDENUSDT",
-  "AIUSDT",
   "NIGHTUSDT",
+  "AIUSDT",
   "SHIBUSDT",
   "GRAMUSDT",
   "DGAIUSDT",
@@ -781,55 +781,60 @@
    "side": "LONG",
    "leverage": 20,
    "risk": "high",
-   "tag": "Breakout 20",
+   "tag": "6/8",
    "reasons": [
-    "closed above the 20-bar high",
-    "ADX 35 \u2014 trending"
+    "EMA21 > EMA50",
+    "EMA50 > EMA200",
+    "price above EMA21",
+    "MACD above signal",
+    "ADX 45 (trending)",
+    "volume above average"
    ],
-   "strat": "brk",
-   "strat_name": "Breakout",
-   "entry": 4.702,
-   "stop": 4.652,
-   "initial_stop": 4.652,
-   "atr_pct": 0.71,
-   "adx": 34.5,
-   "at": 1798360200000,
-   "idx": 295,
+   "strat": "confluence",
+   "strat_name": "Confluence",
+   "entry": 4.701,
+   "stop": 4.647,
+   "initial_stop": 4.647,
+   "atr_pct": 0.76,
+   "adx": 44.6,
+   "at": 1798363800000,
+   "idx": 298,
    "targets": [
     {
      "index": 1,
-     "price": 4.727,
-     "roi": 10.64
+     "price": 4.728,
+     "roi": 11.47
     },
     {
      "index": 2,
-     "price": 4.752,
-     "roi": 21.29
+     "price": 4.755,
+     "roi": 22.95
     },
     {
      "index": 3,
-     "price": 4.785,
-     "roi": 35.48
+     "price": 4.791,
+     "roi": 38.24
     },
     {
      "index": 4,
-     "price": 4.819,
-     "roi": 49.67
+     "price": 4.827,
+     "roi": 53.54
     },
     {
      "index": 5,
-     "price": 4.869,
-     "roi": 70.96
+     "price": 4.881,
+     "roi": 76.49
     }
    ],
    "stf": "15m",
    "ttf": "1h",
+   "score": 6,
    "agree": 4,
    "agree_of": 4,
-   "hits": 1,
+   "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 4.702,
+   "price": 4.701,
    "roi": -2.8,
    "chase": {
     "verdict": "take",
@@ -840,12 +845,12 @@
    },
    "confidence": 94,
    "record": {
-    "n": 103,
+    "n": 102,
     "wins": 55,
-    "rate": 53
+    "rate": 54
    },
-   "last_price": 4.702,
-   "published": 1798364635397
+   "last_price": 4.701,
+   "published": 1798364713772
   },
   {
    "symbol": "MAGICUSDT",
@@ -1080,82 +1085,6 @@
    "be": false
   },
   {
-   "symbol": "STRKUSDT",
-   "side": "LONG",
-   "leverage": 11,
-   "risk": "medium",
-   "tag": "6/8",
-   "reasons": [
-    "EMA21 > EMA50",
-    "EMA50 > EMA200",
-    "price above EMA21",
-    "RSI 60 in band",
-    "MACD above signal",
-    "ADX 36 (trending)"
-   ],
-   "strat": "confluence",
-   "strat_name": "Confluence",
-   "entry": 0.06468,
-   "stop": 0.06294,
-   "initial_stop": 0.06294,
-   "atr_pct": 1.79,
-   "adx": 35.9,
-   "at": 1798356600000,
-   "idx": 291,
-   "targets": [
-    {
-     "index": 1,
-     "price": 0.06555,
-     "roi": 14.78
-    },
-    {
-     "index": 2,
-     "price": 0.06642,
-     "roi": 29.57
-    },
-    {
-     "index": 3,
-     "price": 0.06758,
-     "roi": 49.28
-    },
-    {
-     "index": 4,
-     "price": 0.06874,
-     "roi": 68.99
-    },
-    {
-     "index": 5,
-     "price": 0.07048,
-     "roi": 98.56
-    }
-   ],
-   "stf": "15m",
-   "ttf": "1h",
-   "score": 6,
-   "agree": 4,
-   "agree_of": 4,
-   "hits": 1,
-   "status": "in_progress",
-   "closed_at": null,
-   "price": 0.06429,
-   "roi": -8.17,
-   "chase": {
-    "verdict": "take",
-    "ran": -0.22,
-    "why": [
-     "still within 0.5R of the signal price"
-    ]
-   },
-   "confidence": 93,
-   "record": {
-    "n": 79,
-    "wins": 49,
-    "rate": 62
-   },
-   "last_price": 0.06433,
-   "published": 1798364635397
-  },
-  {
    "symbol": "LITEUSDT",
    "side": "LONG",
    "leverage": 8,
@@ -1291,23 +1220,23 @@
    "hits": 2,
    "status": "in_progress",
    "closed_at": null,
-   "price": 4.571,
-   "roi": 0.61,
+   "price": 4.554,
+   "roi": -2.56,
    "chase": {
     "verdict": "take",
-    "ran": 0.06,
+    "ran": -0.04,
     "why": [
      "still within 0.5R of the signal price"
     ]
    },
    "confidence": 92,
    "record": {
-    "n": 83,
-    "wins": 43,
-    "rate": 52
+    "n": 82,
+    "wins": 42,
+    "rate": 51
    },
-   "last_price": 4.5686,
-   "published": 1798364635397
+   "last_price": 4.5577,
+   "published": 1798364713772
   },
   {
    "symbol": "CHIPUSDT",
@@ -2315,6 +2244,83 @@
    "be": false
   },
   {
+   "symbol": "INITUSDT",
+   "side": "LONG",
+   "leverage": 4,
+   "risk": "high",
+   "tag": "7/8",
+   "reasons": [
+    "EMA21 > EMA50",
+    "EMA50 > EMA200",
+    "price above EMA21",
+    "RSI 53 in band",
+    "MACD above signal",
+    "MACD histogram expanding",
+    "ADX 36 (trending)"
+   ],
+   "strat": "confluence",
+   "strat_name": "Confluence",
+   "entry": 0.2481,
+   "stop": 0.23016,
+   "initial_stop": 0.23016,
+   "atr_pct": 4.82,
+   "adx": 35.7,
+   "at": 1798358400000,
+   "idx": 298,
+   "targets": [
+    {
+     "index": 1,
+     "price": 0.25707,
+     "roi": 14.46
+    },
+    {
+     "index": 2,
+     "price": 0.26604,
+     "roi": 28.93
+    },
+    {
+     "index": 3,
+     "price": 0.278,
+     "roi": 48.21
+    },
+    {
+     "index": 4,
+     "price": 0.28996,
+     "roi": 67.49
+    },
+    {
+     "index": 5,
+     "price": 0.3079,
+     "roi": 96.42
+    }
+   ],
+   "stf": "1h",
+   "ttf": "4h",
+   "score": 7,
+   "agree": 4,
+   "agree_of": 4,
+   "hits": 0,
+   "status": "in_progress",
+   "closed_at": null,
+   "price": 0.25107,
+   "roi": 4.23,
+   "chase": {
+    "verdict": "take",
+    "ran": 0.17,
+    "why": [
+     "still within 0.5R of the signal price"
+    ]
+   },
+   "confidence": 89,
+   "record": {
+    "n": 61,
+    "wins": 29,
+    "rate": 48
+   },
+   "last_price": 0.25122,
+   "published": 1798364713772
+  },
+  {
    "symbol": "MRVLUSDT",
    "side": "LONG",
    "leverage": 17,
@@ -2398,6 +2404,82 @@
    "be": false
   },
   {
+   "symbol": "STRKUSDT",
+   "side": "LONG",
+   "leverage": 4,
+   "risk": "high",
+   "tag": "6/8",
+   "reasons": [
+    "EMA21 > EMA50",
+    "EMA50 > EMA200",
+    "price above EMA21",
+    "RSI 65 in band",
+    "ADX 35 (trending)",
+    "volume above average"
+   ],
+   "strat": "confluence",
+   "strat_name": "Confluence",
+   "entry": 0.06497,
+   "stop": 0.06036,
+   "initial_stop": 0.06036,
+   "atr_pct": 4.73,
+   "adx": 34.8,
+   "at": 1798344000000,
+   "idx": 298,
+   "targets": [
+    {
+     "index": 1,
+     "price": 0.06728,
+     "roi": 14.2
+    },
+    {
+     "index": 2,
+     "price": 0.06958,
+     "roi": 28.4
+    },
+    {
+     "index": 3,
+     "price": 0.07266,
+     "roi": 47.33
+    },
+    {
+     "index": 4,
+     "price": 0.07573,
+     "roi": 66.26
+    },
+    {
+     "index": 5,
+     "price": 0.08034,
+     "roi": 94.66
+    }
+   ],
+   "stf": "4h",
+   "ttf": "1d",
+   "score": 6,
+   "agree": 3,
+   "agree_of": 4,
+   "hits": 0,
+   "status": "in_progress",
+   "closed_at": null,
+   "price": 0.06439,
+   "roi": -4.13,
+   "chase": {
+    "verdict": "take",
+    "ran": -0.13,
+    "why": [
+     "still within 0.5R of the signal price"
+    ]
+   },
+   "confidence": 88,
+   "record": {
+    "n": 73,
+    "wins": 45,
+    "rate": 62
+   },
+   "last_price": 0.06434,
+   "published": 1798364713772
+  },
+  {
    "symbol": "PUMPUSDT",
    "side": "SHORT",
    "leverage": 11,
@@ -2467,83 +2549,6 @@
    },
    "last_price": 0.004165,
    "published": 1792367979583
-  },
-  {
-   "symbol": "INITUSDT",
-   "side": "LONG",
-   "leverage": 4,
-   "risk": "high",
-   "tag": "7/8",
-   "reasons": [
-    "EMA21 > EMA50",
-    "EMA50 > EMA200",
-    "price above EMA21",
-    "RSI 53 in band",
-    "MACD above signal",
-    "MACD histogram expanding",
-    "ADX 36 (trending)"
-   ],
-   "strat": "confluence",
-   "strat_name": "Confluence",
-   "entry": 0.2481,
-   "stop": 0.23016,
-   "initial_stop": 0.23016,
-   "atr_pct": 4.82,
-   "adx": 35.7,
-   "at": 1798358400000,
-   "idx": 298,
-   "targets": [
-    {
-     "index": 1,
-     "price": 0.25707,
-     "roi": 14.46
-    },
-    {
-     "index": 2,
-     "price": 0.26604,
-     "roi": 28.93
-    },
-    {
-     "index": 3,
-     "price": 0.278,
-     "roi": 48.21
-    },
-    {
-     "index": 4,
-     "price": 0.28996,
-     "roi": 67.49
-    },
-    {
-     "index": 5,
-     "price": 0.3079,
-     "roi": 96.42
-    }
-   ],
-   "stf": "1h",
-   "ttf": "4h",
-   "score": 7,
-   "agree": 4,
-   "agree_of": 4,
-   "hits": 0,
-   "status": "in_progress",
-   "closed_at": null,
-   "price": 0.25127,
-   "roi": 4.55,
-   "chase": {
-    "verdict": "take",
-    "ran": 0.18,
-    "why": [
-     "still within 0.5R of the signal price"
-    ]
-   },
-   "confidence": 87,
-   "record": {
-    "n": 61,
-    "wins": 27,
-    "rate": 44
-   },
-   "last_price": 0.25118,
-   "published": 1798364635397
   },
   {
    "symbol": "GPSUSDT",
@@ -2674,11 +2679,11 @@
    "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 0.5761,
-   "roi": -0.92,
+   "price": 0.576,
+   "roi": -1.14,
    "chase": {
     "verdict": "take",
-    "ran": 0.03,
+    "ran": 0.02,
     "why": [
      "still within 0.5R of the signal price"
     ]
@@ -2686,11 +2691,11 @@
    "confidence": 86,
    "record": {
     "n": 93,
-    "wins": 47,
-    "rate": 51
+    "wins": 48,
+    "rate": 52
    },
-   "last_price": 0.5761,
-   "published": 1798364635397
+   "last_price": 0.576,
+   "published": 1798364713772
   },
   {
    "symbol": "ONDOUSDT",
@@ -4115,7 +4120,7 @@
    "atr_pct": 0.5,
    "adx": 36.2,
    "at": 1798362000000,
-   "idx": 297,
+   "idx": 296,
    "targets": [
     {
      "index": 1,
@@ -4151,23 +4156,23 @@
    "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 811.05,
-   "roi": -10.71,
+   "price": 810.72,
+   "roi": -11.52,
    "chase": {
     "verdict": "take",
-    "ran": -0.53,
+    "ran": -0.58,
     "why": [
      "still within 0.5R of the signal price"
     ]
    },
    "confidence": 81,
    "record": {
-    "n": 71,
-    "wins": 35,
-    "rate": 49
+    "n": 68,
+    "wins": 34,
+    "rate": 50
    },
-   "last_price": 810.99,
-   "published": 1798364635397
+   "last_price": 810.97,
+   "published": 1798364713772
   },
   {
    "symbol": "LITUSDT",
@@ -6754,23 +6759,23 @@
    "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 0.2549,
-   "roi": -5.04,
+   "price": 0.2551,
+   "roi": -3.71,
    "chase": {
     "verdict": "take",
-    "ran": -0.09,
+    "ran": -0.05,
     "why": [
      "still within 0.5R of the signal price"
     ]
    },
    "confidence": 63,
    "record": {
-    "n": 64,
+    "n": 66,
     "wins": 27,
-    "rate": 42
+    "rate": 41
    },
-   "last_price": 0.2549,
-   "published": 1798364635397
+   "last_price": 0.255,
+   "published": 1798364713772
   },
   {
    "symbol": "APRUSDT",
@@ -8041,6 +8046,73 @@
  ],
  "pending": [
   {
+   "symbol": "PIEVERSEUSDT",
+   "side": "SHORT",
+   "leverage": 9,
+   "risk": "low",
+   "tag": "TT 10",
+   "reasons": [
+    "Target Trend(10) flipped down",
+    "close crossed below SMA(low) - band",
+    "stop rides the opposite band"
+   ],
+   "strat": "tt",
+   "strat_name": "Target Trend",
+   "entry": 4.559,
+   "stop": 4.702,
+   "initial_stop": 4.702,
+   "atr_pct": 1.37,
+   "adx": 29.5,
+   "at": 1798363800000,
+   "idx": 298,
+   "targets": [
+    {
+     "index": 1,
+     "price": 4.418,
+     "roi": 27.78
+    },
+    {
+     "index": 2,
+     "price": 4.278,
+     "roi": 55.56
+    },
+    {
+     "index": 3,
+     "price": 4.137,
+     "roi": 83.34
+    },
+    {
+     "index": 4,
+     "price": 3.996,
+     "roi": 111.11
+    },
+    {
+     "index": 5,
+     "price": 3.855,
+     "roi": 138.89
+    }
+   ],
+   "stf": "15m",
+   "ttf": "1h",
+   "agree": 2,
+   "agree_of": 4,
+   "hits": 0,
+   "status": "in_progress",
+   "closed_at": null,
+   "price": 4.554,
+   "roi": -0.35,
+   "chase": {
+    "verdict": "take",
+    "ran": 0.03,
+    "why": [
+     "still within 0.5R of the signal price"
+    ]
+   },
+   "waiting_for": "the 1h trend is the other way",
+   "pending": true,
+   "confidence": 78
+  },
+  {
    "symbol": "INITUSDT",
    "side": "SHORT",
    "leverage": 3,
@@ -8093,11 +8165,11 @@
    "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 0.25127,
-   "roi": -13.54,
+   "price": 0.25107,
+   "roi": -13.29,
    "chase": {
     "verdict": "take",
-    "ran": -0.41,
+    "ran": -0.4,
     "why": [
      "still within 0.5R of the signal price"
     ]
@@ -8166,18 +8238,18 @@
    "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 811.0,
-   "roi": -9.95,
+   "price": 810.75,
+   "roi": -9.6,
    "chase": {
     "verdict": "take",
-    "ran": -0.28,
+    "ran": -0.27,
     "why": [
      "still within 0.5R of the signal price"
     ]
    },
    "waiting_for": "only 1 of 4 reads back it (2 needed)",
    "pending": true,
-   "confidence": 67
+   "confidence": 68
   },
   {
    "symbol": "INJUSDT",
@@ -8232,8 +8304,8 @@
    "hits": 0,
    "status": "in_progress",
    "closed_at": null,
-   "price": 5.2,
-   "roi": -16.33,
+   "price": 5.199,
+   "roi": -16.17,
    "chase": {
     "verdict": "take",
     "ran": -0.51,
@@ -8246,5 +8318,5 @@
    "confidence": 38
   }
  ],
- "merged_with": 1798364559117
+ "merged_with": 1798364635397
 }
